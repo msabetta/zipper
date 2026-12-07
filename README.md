@@ -37,7 +37,7 @@ mv zipper-linux-amd64 ~/.local/bin/zipper
 Richiede Go 1.22 o successivo.
 
 ```bash
-git clone https://github.com/mariosabetta/zipper.git
+git clone https://github.com/msabetta/zipper.git
 cd zipper
 go build -o zipper .
 ```
